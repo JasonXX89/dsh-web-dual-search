@@ -61,7 +61,7 @@ TinyFish 的字段名与接缝几乎对齐（`snippet`/`description`），直映
     dsh plugin --profile web add ./dsh-web-dual-search
 
 没有 pnpm 时（本机现状）：把包软链进 profile 的 `node_modules`，并把
-`dsh-web-dual-search` 加进 profile `package.json` 的
+`web-dual-search` 加进 profile `package.json` 的
 `dsh.profile.bundles` 与 `dependencies`，peer 依赖软链到 dsh 安装目录。
 
 ## 配置

@@ -1,12 +1,9 @@
 {
-  "name": "dsh-web-dual-search",
+  "name": "web-dual-search",
   "version": "0.1.0",
-  "description": "Tavily and TinyFish web search/fetch providers for the DeepSeek Harness web capability seam (ctx.web) — one plugin, two backends, selectable per operation.",
+  "description": "Tavily and TinyFish web search/fetch providers for web capability seam (ctx.web) — one plugin, two backends, selectable per operation.",
   "keywords": [
     "cordis",
-    "deepseek-harness",
-    "dsh",
-    "dsh-plugin",
     "search",
     "fetch",
     "tavily",
@@ -47,7 +44,8 @@
     "@deepseek-ai/dsh-web": "0.2.2-rc.1"
   },
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "dsh": "^0.2.0-rc.1 || >=0.2.1-0 <0.3.0"
   },
   "dsh": {
     "bundle": {
